@@ -33,3 +33,5 @@ _These rooms are the current room, the one above, and the one below._
 *Room building (Mechanics)*
 *Display (Girraphics)*
 *BGM/SFX (Audio)*
+
+## 4. More Obstacles/Enemies!
