@@ -35,3 +35,5 @@ _These rooms are the current room, the one above, and the one below._
 *BGM/SFX (Audio)*
 
 ## 4. More Obstacles/Enemies!
+_Portal-esque wormholes that have a definite entrance/exit and preserve the player's momentum_
+_Basic moving platforms_
