@@ -27,8 +27,10 @@ This allowed for much greater flexibility.
 
 The room system builds a queue of pre-generated rooms.
 They follow a similar structural convention.
+
 1. No platforms on the bottom layer.
 2. Required platforms on the top layer.
+
 Each room is designed with a mini challenge in mind.
 The queue also controls the wave that slowly engulfs the tower.
 The wave maintains a max distance of five rooms.
